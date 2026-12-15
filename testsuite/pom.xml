@@ -135,6 +135,8 @@
     <plugins>
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
+        <!-- surefire 2.22.2 cannot rerun failing JUnit 5 tests; 3.2.5 can (rerunFailingTestsCount for UDP IPv6 flakes) -->
+        <version>3.2.5</version>
         <configuration>
           <testSourceDirectory>${project.build.sourceDirectory}</testSourceDirectory>
           <testClassesDirectory>${project.build.outputDirectory}</testClassesDirectory>
